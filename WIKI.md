@@ -65,9 +65,111 @@ in mijn +page.svelte map heb ik deze code neergezet:
 <SliceZone slices={data.slices} {components} />
 ```
 
+In routes heb ik een +layout.svelte bestand aangemaakt en daar dit in gestopt:
+
+```js
+<script>
+    import global from '../global.css'
+</script>
+
+
+<slot />
+```
+
+Dit zorgt ervoor dat de css die ik in mijn global.css stop overal wordt gebruikt. Alleen heb ik dit voor nu nog niet nodig gehad. Alle slices worden in de <slot /> gestopt.
+
+
+In de +page.server.js heb ik de type en UID moeten veranderen:
+
+```js
+import { createClient } from '$lib/prismicio';
+
+export const prerender = true;
+
+/** @type {import('./$types').PageServerLoad} */
+export async function load() {
+	const client = createClient();
+	const document  = await client.getByUID('home', "mohamed-taissate");
+    
+	return document.data
+}
+```
+
+de home is de page type en mijn naam die je daar ziet is de UID die je invoert op de pagina in prismic.
 
 
 
+In prismicio.js heb ik de juiste path toegevoegd:
+
+```js
+const routes = [
+	{
+		type: 'home',
+		path: '/:uid'
+	}
+];
+
+```
+
+
+En hier in mijn image slice index.svelte map heb ik mijn gegevens kunnen ophalen van prismic en heb ik de styling kunnen aanpassen.
+
+Ik wist wat de juiste pathing was naar de juiste gegevens die ik nodig had door heel simpel een console.log in mijn dev omgeving(localhost) te plaatsen. Dit deed ik in mijn script:
+
+```js
+<script>
+	import { SliceSimulator } from "@slicemachine/adapter-sveltekit/simulator";
+
+	/** @type {import("@prismicio/client").Content.ImageSlice} */
+	export let slice;
+
+	console.log(slice)
+</script>
+```
+
+En dan kon ik het object dus zien in mijn inspect element console op de browser.
+Hier een voorbeeld van hoe ik mijn image en mijn naam ophaal uit prismic:
+
+```js
+        <article>
+		<img src={slice.primary.image.url} alt="">
+		<p class="naam">{slice.primary.name[0].text}</p>
+	</article>
+```
+
+Ook kon ik heel makkelijk mijn styling in de zelfde file aanmaken. Dit vind ik makkelijker werken omdat je dan niet elke keer naar een ander bestand hoeft en ook is de css in die bepaalde slice alleen voor die slice waardoor het niet de styling van andere slices aan kan passen.
+
+Ik heb een paar dingen van vorig jaar meegenomen om mezelf te refreshen. Waaronder custom properties en keyframes. Ook zal ik nog media queries moeten maken om het responsive te krijgen.
+
+Hier mijn custom properties:
+
+```js
+--primary: black;
+	--secondary: gold;
+	--tertiary: white;
+```
+
+Hier mijn keyframe:
+
+```js
+.opleidingen:hover{
+  animation-name: scale;
+  animation-duration: 5s;
+  animation-iteration-count: 5;
+}
+
+@keyframes scale {
+0%{
+  scale: 1;
+}
+50%{
+  scale: 1.1;
+}
+100% {
+    scale: 1;
+  }
+}
+```
 
 
 # Integreren
