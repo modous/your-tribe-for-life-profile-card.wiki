@@ -130,7 +130,7 @@ Ik wist wat de juiste pathing was naar de juiste gegevens die ik nodig had door 
 En dan kon ik het object dus zien in mijn inspect element console op de browser.
 Hier een voorbeeld van hoe ik mijn image en mijn naam ophaal uit prismic:
 
-```js
+```html
         <article>
 		<img src={slice.primary.image.url} alt="">
 		<p class="naam">{slice.primary.name[0].text}</p>
@@ -143,7 +143,7 @@ Ik heb een paar dingen van vorig jaar meegenomen om mezelf te refreshen. Waarond
 
 Hier mijn custom properties:
 
-```js
+```css
 --primary: black;
 	--secondary: gold;
 	--tertiary: white;
@@ -151,7 +151,7 @@ Hier mijn custom properties:
 
 Hier mijn keyframe:
 
-```js
+```css
 .opleidingen:hover{
   animation-name: scale;
   animation-duration: 5s;
@@ -170,6 +170,7 @@ Hier mijn keyframe:
   }
 }
 ```
+
 
 
 # Integreren
