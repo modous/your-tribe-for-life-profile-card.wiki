@@ -15,7 +15,7 @@ Defenition of done:
 
 Wij hebben alle bestanden moeten downloaden van Sveltekit en ook heb ik een project moeten aanmaken in Prismic.
 
-[Sveltekit documentatie](https://prismic.io/docs/svelte-fetch-data)
+[Prismic Sveltekit documentatie](https://prismic.io/docs/svelte-fetch-data)
 
 Ik had het project 10x opnieuw moeten installeren omdat ik elke keer niet de complete files binnen kreeg. Ik heb dit probleem verholpen door in mijn eigen files te gaan en alle projecten te verwijderen. Ook heb ik via een externe terminal de bestanden gedownload.
 
