@@ -179,7 +179,15 @@ Ik heb mijn website live gezet op Vercel:
 
 <img width="1357" alt="image" src="https://github.com/modous/your-tribe-for-life-profile-card/assets/34092733/0c2201fd-3ff9-48a1-b380-797007b3e335">
 
+https://your-tribe-for-life-profile-card-lac.vercel.app/
 
 
 # Testen
+
+Ik heb een lighthouse test gedaan op mijn website en daar zijn deze scores uit gekomen:
+<img width="626" alt="image" src="https://github.com/modous/your-tribe-for-life-profile-card/assets/34092733/e6e2a0af-b39e-4925-b545-b4be85f66f8d">
+
+Ik heb zelf ook even gekeken en zag dat mijn website niet responsive was. Ik heb namelijk vanuit een computerscherm perspectief mijn website zitten bouwen. Krijn heeft gekeken naar mijn code en zag dat ik ook veel gebruik maakte van vaste units in mijn css. Hij heeft mij toen een link gestuurd:https://polypane.app/blog/responsive-design-ground-rules/
+
+Ik ga deze website doorlezen en mijn projecten vanaf nu vanuit mobile perspectief coderen.
 
