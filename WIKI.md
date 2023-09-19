@@ -175,5 +175,11 @@ Hier mijn keyframe:
 
 # Integreren
 
+Ik heb mijn website live gezet op Vercel:
+
+<img width="1357" alt="image" src="https://github.com/modous/your-tribe-for-life-profile-card/assets/34092733/0c2201fd-3ff9-48a1-b380-797007b3e335">
+
+
 
 # Testen
+
