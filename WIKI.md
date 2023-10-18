@@ -36,6 +36,7 @@ Hierbij mijn schets van mijn visitekaartje:
 
 <img width="489" alt="image" src="https://github.com/modous/your-tribe-for-life-profile-card/assets/34092733/54144917-6d7e-4ce4-bd91-66619d8a7d05">
 
+Je ziet hier een plaatje van mezelf en daaronder komt een stukje over mijzelf. Daarna nog de opleidingen die ik heb gedaan.
 ik wou het simpel houden omdat ik eerst moest leren hoe ik met sveltekit aan het werk moest.
 
 # Bouwen 
